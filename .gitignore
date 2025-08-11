@@ -18,6 +18,9 @@ Pods/
 ### Package Lock ###
 package-lock.json
 
+### env file ###
+.env.local
+
 ### Java ###
 # Compiled class file
 *.class
